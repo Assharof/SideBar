@@ -1,0 +1,38 @@
+/* Slide Bar */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  background-color: hsla(213, 76%, 52%, 0.633);
+  color: white;
+}
+
+.SildeBarcontainer {
+  position: fixed;
+  width: 300px;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  transform: perspective();
+  background-color: brown;
+  transform: translateX(-100%);
+}
+
+.links {
+  color: white;
+}
+
+.href {
+  text-decoration: none;
+  color: white;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}
